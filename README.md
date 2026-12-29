@@ -22,6 +22,8 @@ Pick a boss and practice one mechanic at a time in your browser. The drills use 
 
 [Project files](https://github.com/riles22/boss-drills) · [Report an issue](https://github.com/riles22/boss-drills/issues)
 
+[Browse all my WoW repositories →](https://github.com/riles22?tab=repositories&q=topic%3Aworld-of-warcraft)
+
 ---
 
 **On Discord** · [Skill Issue Bot](https://github.com/riles22/Skill-Issue-Bot#setup) is a soundboard you can host yourself. Try `!airhorn truck` when the raid finally gets the kill.
