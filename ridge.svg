@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 166" width="1200" height="166">
+  <title>A lantern marks the trail to a mountain pass</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#101c38"/><stop offset=".54" stop-color="#326077"/><stop offset=".86" stop-color="#ecaa7e"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#ffda74" stop-opacity=".88"/><stop offset="1" stop-color="#f18b32" stop-opacity="0"/>
+    </radialGradient>
+    <path id="pine" d="M0 0l-6 18 3-1-7 12 5-1-8 12 6-2-9 12 14-3v8h4v-8l14 3-9-12 6 2-8-12 5 1-7-12 3 1Z"/>
+    <g id="cluster">
+      <use xlink:href="#pine" transform="translate(0 10) scale(.9)"/>
+      <use xlink:href="#pine" transform="translate(16) scale(1.1)"/>
+      <use xlink:href="#pine" transform="translate(33 18) scale(.7)"/>
+    </g>
+    <path id="star" d="M0-7 1-1 5 0 1 1 0 7-1 1-5 0-1-1Z"/>
+    <clipPath id="edge"><rect width="1200" height="166" rx="11"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <path fill="url(#sky)" d="M0 0h1200v166H0z"/>
+    <path fill="#82dcce" opacity=".14" d="M0 0h465Q268 12 138 57T0 80M680 0h520v28C1007 89 969-9 680 0"/>
+    <g fill="#ffefc6">
+      <circle cx="692" cy="95" r="32"/>
+      <use xlink:href="#star" x="163" y="22"/><use xlink:href="#star" x="388" y="43"/>
+      <use xlink:href="#star" x="775" y="23"/><use xlink:href="#star" x="1047" y="32"/>
+      <path stroke="#fff3d7" stroke-width="2" stroke-linecap="round" d="M72 17h0m23 13h0m126-5h0m34 23h0m70-27h0m89-6h0m54 24h0m56 14h0m30-40h0m72 18h0m25 10h0m34-24h0m53 15h0m49 12h0m18-31h0m42 19h0m29-14h0m53 6h0m46-11h0m90 31h0m20-33h0"/>
+    </g>
+    <path fill="#617d8b" d="M104 137 246 57 358 77 418 54 509 101 548 71 611 106 642 94 670 108 747 82 826 103 922 37 1070 130v36H104Z"/>
+    <path fill="#355368" d="M0 88 128 49 201 81 310 16 345 48 361 41 434 95 481 67 561 112 610 99 690 136 745 98 767 102 853 40 883 68 910 59 987 99 1072 30 1200 88v78H0Z"/>
+    <path fill="#c5d7d1" d="m259 46 51-30 35 32-26-13 5 16-21-20-10 18-3-11-20 15 6-12Zm73 14 29-19 26 20-26-10-4 10-4-8Zm471 16 50-36 30 28-31-16-8 18-1-11-18 15 6-12Z"/>
+    <path fill="#1e3a50" d="M0 62 148 97 235 69 378 133 448 100 589 146 690 130 731 118 812 104 866 85 943 105 1068 57 1200 41v125H0Z"/>
+    <g fill="#112a3b">
+      <path d="M0 77Q185 115 377 139T660 151Q944 111 1035 98T1200 67v99H0Z"/>
+      <use xlink:href="#cluster" x="40" y="46"/><use xlink:href="#cluster" x="97" y="62"/>
+      <use xlink:href="#cluster" x="152" y="78"/><use xlink:href="#cluster" x="281" y="88"/>
+      <use xlink:href="#cluster" x="800" y="89"/><use xlink:href="#cluster" x="858" y="74"/>
+      <use xlink:href="#cluster" x="1052" y="46"/><use xlink:href="#cluster" x="1100" y="38"/>
+    </g>
+    <g fill="#091a2a">
+      <path d="M0 107 219 137 482 154 602 166H0ZM565 166 827 135 931 112 1030 108 1200 68v98Z"/>
+      <use xlink:href="#cluster" transform="translate(-7 6) scale(2.1)"/>
+      <use xlink:href="#cluster" transform="translate(79 47) scale(1.6)"/>
+      <use xlink:href="#cluster" transform="translate(202 73) scale(1.36)"/>
+      <use xlink:href="#cluster" transform="translate(1020 40) scale(1.6)"/>
+      <use xlink:href="#cluster" transform="translate(1124 3) scale(2)"/>
+      <path d="M961 119V49l4-5 4 5v70Zm-39-65h63v5h-63Zm9 22 10-8 10 8-3 20h-14Z"/>
+      <path stroke="#091a2a" stroke-width="3" d="M941 55v15m5-14 17 15"/>
+    </g>
+    <circle fill="url(#light)" cx="941" cy="85" r="40"/>
+    <path fill="#fff1ac" d="M935 78h12l-2 14h-8Z"/>
+    <path fill="#eaa779" d="M697 166q42-12 130-20t96-28q-1 14-90 21t-136 27Z"/>
+  </g>
+</svg>
