@@ -1,5 +1,3 @@
-![A lantern marks the trail to a mountain pass under a sky full of stars](ridge.svg)
-
 ## World of Warcraft
 
 I’m **riles22**. I build tools for two questions that come up before raid night. How’s my spec doing? And where am I supposed to stand?
