@@ -1,6 +1,6 @@
-## World of Warcraft
+![A lantern marks the trail to a mountain pass under a sky full of stars](ridge.svg)
 
-I’m **riles22**. I build tools for two questions that come up before raid night. How’s my spec doing? And where am I supposed to stand?
+## World of Warcraft
 
 ### [WoW Spec Tracker](https://wowspectracker.com/) · Retail
 
